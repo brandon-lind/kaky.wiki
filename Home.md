@@ -6,12 +6,12 @@ KAKY is a super-simple chore tracking application intended for use by my childre
 Users can be assigned to more than one entitlement.
 
 ## Entitlements
-* AssignWork
-* AcceptWork
-* InvoiceForSelf
-* InvoiceForOther
-* MarkInvoicePaid
-* ManageWorkItems
-* ManageRateSheet
-* ManageUsers
+* AssignWork - Allows the user to assign work to another user
+* AcceptWork - Allows the user to accept (or reject) work requests
+* ReassignWork - Allows the user to reassign work to another user (who has the AcceptWork entitlement)
+* InvoiceForSelf - Allows the user to invoice the requestor for the work assigned to them
+* InvoiceForOther - Allows the user to invoice another user for work done by another user
+* MarkInvoicePaidForSelf - Allows the user to mark their own invoices as paid
+* MarkInvoicePaidForOther - Allows the user to mark another users invoice as paid
+* ManageWorkItems - Allows the user to create, edit, or deactivate the work items in the system  
 
