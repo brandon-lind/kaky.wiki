@@ -15,3 +15,15 @@ Users can be assigned to more than one entitlement.
 * MarkInvoicePaidForOther - Allows the user to mark another users invoice as paid
 * ManageWorkItems - Allows the user to create, edit, or deactivate the work items in the system  
 
+# Work Request Status
+Work requests have different status depending on where it is in the flow. Work requests cannot be re-opened once closed or cancelled. 
+
+* open - The work request is waiting on the selected user to either accept or reject the work request.
+* closed - The work request has been completed, typically by the user getting paid. Only the worker can close a request.
+* cancelled - The work request was cancelled and no longer valid. Only the submitter can cancel a request.
+* rejected - The user has rejected the work request. The submitted can choose to edit the request and resubmit (moving back to the open status) or cancel the request.
+* working - The user has accepted the work request and is working on the item requested.
+* waiting_for_payment - The user has completed the work and submitted an invoice to the requestor.
+* paid - The requestor has paid the invoice. Only the requestor can set a work request to the paid status.
+
+![Work Request Status Flow](https://github.com/brandon-lind/kaky/blob/master/Docs/kaky-1-pager.jpg?raw=true)
