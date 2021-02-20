@@ -13,7 +13,8 @@ Users can be assigned to more than one entitlement.
 * InvoiceForOther - Allows the user to invoice another user for work done by another user
 * MarkInvoicePaidForSelf - Allows the user to mark their own invoices as paid
 * MarkInvoicePaidForOther - Allows the user to mark another users invoice as paid
-* ManageWorkItems - Allows the user to create, edit, or deactivate the work items in the system  
+* ManageWorkItems - Allows the user to create, edit, or deactivate the work items in the system
+* ManageUsers - Allows the user to edit other user's metadata/profile information
 
 # Work Request Status
 Work requests have different status depending on where it is in the flow. Work requests cannot be re-opened once closed or cancelled. 
